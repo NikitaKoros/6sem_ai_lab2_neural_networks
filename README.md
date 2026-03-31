@@ -1,0 +1,1 @@
+# 6sem_ai_lab2_neural_networks
